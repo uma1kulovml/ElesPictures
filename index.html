@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELES PICTURES - Креативдик Студия</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ELES PICTURES</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Башкы</a></li>
+                <li><a href="#about" class="nav-link">Биз жөнүндө</a></li>
+                <li><a href="#portfolio" class="nav-link">Портфолио</a></li>
+                <li><a href="#services" class="nav-link">Кызматтар</a></li>
+                <li><a href="#contact" class="nav-link">Байланыш</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with 3D Animation -->
+    <section id="home" class="hero">
+        <div class="hero-background"></div>
+        <canvas id="canvas3d"></canvas>
+        <div class="hero-content">
+            <div class="hero-text">
+                <p class="hero-subtitle">МАКТАНЫЧА ТАНЫШТЫРАБЫЗ</p>
+                <h1 class="hero-title" id="eles-text">Eles</h1>
+                <p class="hero-tagline">ДИСПЛЕЙ СКРИПТ</p>
+                <p class="hero-studio">ELES PICTURES тарабынан</p>
+                <a href="#portfolio" class="cta-button">Биздин Жумуштарды Көрүү</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Биз Жөнүндө</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Креативдик Жогорку Сапат</h3>
+                    <p>ELES PICTURES - бул визуалдык окуяларды, дизайн жана цифралык тажрыйбаларды адистештирген заманбап креативдик студия. Биз инновациялык дизайн жана кереметтүү визуалдар аркылуу идеяларды жашоого алып келебиз.</p>
+                    <p>Биздин жөндөмдүү креативдик командабыз күтүүлгөндөн ашып, туруктуу таасир калтырган натыйжаларды жеткирүү үчүн тынымсыз иштейт.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="150">0</div>
+                            <div class="stat-label">Долбоорлор</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Кардарлар</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label">Жылдар</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <div class="gradient-box"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Биздин Жумуштар</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3>Бренд Идентификациясы</h3>
+                            <p>Визуалдык Дизайн</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="animation">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3>3D Анимация</h3>
+                            <p>Кыймыл Графикасы</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3>Типография</h3>
+                            <p>Дисплей Скрипт</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3>Цифралык Көркөм</h3>
+                            <p>Креативдик Жетекчилик</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="animation">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3>Визуалдык Эффекттер</h3>
+                            <p>Пост Продакшн</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="design">
+                    <div class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3>Креативдик Студия</h3>
+                            <p>Бренд Тажрыйбасы</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Биздин Кызматтар</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>3D Анимация</h3>
+                    <p>Заманбап технология менен кереметтүү 3D визуализациялар жана анимациялар, сиздин көрүнүшүңүздү жашоого алып келет.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                        </svg>
+                    </div>
+                    <h3>Бренд Дизайны</h3>
+                    <p>Концепциядан ишке ашырууга чейин толук бренд идентификациясынын чечимдери, эсте калуучу визуалдык тажрыйбаларды түзүү.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                            <polyline points="21 15 16 10 5 21"/>
+                        </svg>
+                    </div>
+                    <h3>Визуалдык Эффекттер</h3>
+                    <p>Кино, видео жана цифралык медиа долбоорлору үчүн кесипкөй VFX жана пост-продакшн кызматтары.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/>
+                            <circle cx="12" cy="13" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Фотография</h3>
+                    <p>Көркөм көрүнүш жана техникалык жогорку сапат менен учурларды жана окуяларды кармоочу креативдик фотография кызматтары.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3>Кыймыл Графикасы</h3>
+                    <p>Аудиторияны кызыктырган жана сиздин билдирүүңүздү натыйжалуу жеткирген динамикалык кыймыл графикасы жана анимациялык контент.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3>Креативдик Консалтинг</h3>
+                    <p>Сиздин көрүнүшүңүздү жана бизнес максаттарыңызды жетишүүгө жардам берген стратегиялык креативдик жетекчилик жана консалтинг.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Байланыш</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Кереметтүү Нерселерди Чогуу Түзөлү</h3>
+                    <p>Биз ар дайым жаңы долбоорлордо иштөөгө жана креативдик акылдар менен кызматташууга кубанычтабыз. Биз менен байланышыңыз жана биз сиздин идеяларыңызды кантип жашоого алып келишибизди талкуулайлы.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                            <span>Жалал-Абад - Арстанбап - Гумхана</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                            <span>uma1kulovml8@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                            <span>0509 323259</span>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Атыңыз" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Электрондук Почтаңыз" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="subject" placeholder="Тема" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Билдирүүңүз" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-button">Билдирүү Жөнөтүү</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">ELES PICTURES</div>
+                <p class="footer-tagline">Визуалдык Жогорку Сапатты Түзүү</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Behance</a>
+                    <a href="#" class="social-link">Dribbble</a>
+                    <a href="#" class="social-link">LinkedIn</a>
+                </div>
+                <p class="footer-copyright">&copy; 2024 ELES PICTURES. Бардык укуктар корголгон.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.2/dist/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
